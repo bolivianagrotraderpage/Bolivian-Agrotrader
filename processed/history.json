@@ -1332,11 +1332,11 @@
     "freight": {},
     "costos": {
       "venta_soja_rosario": {
-        "costo_g_industrial": 336.68,
+        "costo_g_industrial": 343.78,
         "fob_pto_aguirre": {
-          "aceite": 1056.69,
-          "solvente": 313.69,
-          "grano": 336.37
+          "aceite": 1052.8,
+          "solvente": 324.26,
+          "grano": 339.94
         },
         "costo_exp": {
           "aceite": 60.91,
@@ -1344,9 +1344,9 @@
           "grano": 46.85
         },
         "fca_scz_montero": {
-          "aceite": 995.79,
-          "solvente": 266.84,
-          "grano": 289.52
+          "aceite": 991.9,
+          "solvente": 277.41,
+          "grano": 293.09
         }
       },
       "venta_soja_lima": {
@@ -1375,14 +1375,14 @@
       "mercado_exterior": {
         "precios": {
           "rosario": {
-            "soya_grano": 445.71,
-            "harina_solvente": 402.9,
-            "aceite": 1169.5
+            "soya_grano": 449.29,
+            "harina_solvente": 413.5,
+            "aceite": 1165.6
           },
           "chicago": {
-            "soya_grano": 450.407,
-            "harina_solvente": 386.907,
-            "aceite": 1267.658
+            "soya_grano": 465.748,
+            "harina_solvente": 404.875,
+            "aceite": 1311.53
           },
           "desaguadero": {
             "soya_grano": 484.38,
@@ -1392,14 +1392,14 @@
         },
         "base": {
           "rosario_chicago": {
-            "soya_grano": -4.697,
-            "harina_solvente": 15.993,
-            "aceite": -98.16
+            "soya_grano": -16.458,
+            "harina_solvente": 8.625,
+            "aceite": -145.93
           },
           "desaguadero_chicago": {
-            "soya_grano": 33.97,
-            "harina_solvente": -9.58,
-            "aceite": -97.94
+            "soya_grano": 18.63,
+            "harina_solvente": -27.54,
+            "aceite": -141.81
           }
         }
       },
