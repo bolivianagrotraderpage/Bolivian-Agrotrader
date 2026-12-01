@@ -1332,11 +1332,11 @@
     "freight": {},
     "costos": {
       "venta_soja_rosario": {
-        "costo_g_industrial": 343.78,
+        "costo_g_industrial": 341.29,
         "fob_pto_aguirre": {
-          "aceite": 1052.8,
-          "solvente": 324.26,
-          "grano": 339.94
+          "aceite": 1052.11,
+          "solvente": 321.07,
+          "grano": 346.35
         },
         "costo_exp": {
           "aceite": 60.91,
@@ -1344,9 +1344,9 @@
           "grano": 46.85
         },
         "fca_scz_montero": {
-          "aceite": 991.9,
-          "solvente": 277.41,
-          "grano": 293.09
+          "aceite": 991.2,
+          "solvente": 274.22,
+          "grano": 299.5
         }
       },
       "venta_soja_lima": {
@@ -1375,14 +1375,14 @@
       "mercado_exterior": {
         "precios": {
           "rosario": {
-            "soya_grano": 449.29,
-            "harina_solvente": 413.5,
-            "aceite": 1165.6
+            "soya_grano": 455.72,
+            "harina_solvente": 410.3,
+            "aceite": 1164.9
           },
           "chicago": {
-            "soya_grano": 465.748,
-            "harina_solvente": 404.875,
-            "aceite": 1311.53
+            "soya_grano": 467.034,
+            "harina_solvente": 405.095,
+            "aceite": 1314.837
           },
           "desaguadero": {
             "soya_grano": 484.38,
@@ -1392,14 +1392,14 @@
         },
         "base": {
           "rosario_chicago": {
-            "soya_grano": -16.458,
-            "harina_solvente": 8.625,
-            "aceite": -145.93
+            "soya_grano": -11.314,
+            "harina_solvente": 5.205,
+            "aceite": -149.94
           },
           "desaguadero_chicago": {
-            "soya_grano": 18.63,
-            "harina_solvente": -27.54,
-            "aceite": -141.81
+            "soya_grano": 17.35,
+            "harina_solvente": -27.77,
+            "aceite": -145.12
           }
         }
       },
@@ -1416,7 +1416,7 @@
         }
       },
       "resumen_operaciones": {
-        "costo_fca_scz_grano": 288.05,
+        "costo_fca_scz_grano": 287.86,
         "costo_de_maquila": 45.0
       }
     }
