@@ -1325,18 +1325,18 @@
     "costos": {}
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "source_file": "costos-sheets",
     "grains": {},
     "soy_complex": {},
     "freight": {},
     "costos": {
       "venta_soja_rosario": {
-        "costo_g_industrial": 343.47,
+        "costo_g_industrial": 334.1,
         "fob_pto_aguirre": {
-          "aceite": 1058.69,
-          "solvente": 322.37,
-          "grano": 348.83
+          "aceite": 1054.3,
+          "solvente": 310.8,
+          "grano": 350.29
         },
         "costo_exp": {
           "aceite": 60.91,
@@ -1344,9 +1344,9 @@
           "grano": 46.85
         },
         "fca_scz_montero": {
-          "aceite": 997.78,
-          "solvente": 275.52,
-          "grano": 301.98
+          "aceite": 993.39,
+          "solvente": 263.95,
+          "grano": 303.44
         }
       },
       "venta_soja_lima": {
@@ -1375,14 +1375,14 @@
       "mercado_exterior": {
         "precios": {
           "rosario": {
-            "soya_grano": 458.2,
-            "harina_solvente": 411.6,
-            "aceite": 1171.5
+            "soya_grano": 459.67,
+            "harina_solvente": 400.0,
+            "aceite": 1167.1
           },
           "chicago": {
-            "soya_grano": 468.963,
-            "harina_solvente": 399.694,
-            "aceite": 1324.978
+            "soya_grano": 466.024,
+            "harina_solvente": 395.836,
+            "aceite": 1320.348
           },
           "desaguadero": {
             "soya_grano": 484.38,
@@ -1392,14 +1392,14 @@
         },
         "base": {
           "rosario_chicago": {
-            "soya_grano": -10.763,
-            "harina_solvente": 11.906,
-            "aceite": -153.48
+            "soya_grano": -6.354,
+            "harina_solvente": 4.164,
+            "aceite": -153.25
           },
           "desaguadero_chicago": {
-            "soya_grano": 15.42,
-            "harina_solvente": -22.36,
-            "aceite": -155.26
+            "soya_grano": 18.36,
+            "harina_solvente": -18.51,
+            "aceite": -150.63
           }
         }
       },
@@ -1416,7 +1416,7 @@
         }
       },
       "resumen_operaciones": {
-        "costo_fca_scz_grano": 286.96,
+        "costo_fca_scz_grano": 285.7,
         "costo_de_maquila": 45.0
       }
     }
