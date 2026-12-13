@@ -1325,7 +1325,7 @@
     "costos": {}
   },
   {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source_file": "costos-sheets",
     "grains": {},
     "soy_complex": {},
@@ -1416,7 +1416,7 @@
         }
       },
       "resumen_operaciones": {
-        "costo_fca_scz_grano": 286.24,
+        "costo_fca_scz_grano": 287.86,
         "costo_de_maquila": 45.0
       }
     }
